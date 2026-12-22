@@ -1,0 +1,12 @@
+body {
+  background-color: #f8f7fa;
+}
+
+h1 {
+  font-weight: 700;
+}
+
+.affiche {
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
